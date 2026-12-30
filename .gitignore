@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+backend/.env
+backend/.venv/
+backend/.data/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-demo/
+release/
+work/
